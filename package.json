@@ -1,0 +1,23 @@
+{
+  "name": "fs2-abap-mcp",
+  "version": "2.0.0",
+  "description": "NUS ABAP Clean Core Developer Agent MCP Server",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@sap-cloud-sdk/connectivity": "^4.6.0",
+    "@sap-cloud-sdk/http-client": "^4.6.0",
+    "express": "^5.2.1",
+    "zod": "^4.4.1"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,12 @@
+applications:
+  - name: fs2-abap-mcp
+    memory: 256M
+    buildpacks:
+      - nodejs_buildpack
+    command: node server.mjs
+    env:
+      NODE_ENV: production
+      SAP_CLIENT: "200"
+    services:
+      - CreateJournal-destination
+      - CreateJournal-connectivity
